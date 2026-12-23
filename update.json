@@ -1,11 +1,11 @@
 {
-  "version": "1.4.5",
-  "package": "https://github.com/hoquangthaiholy/refine-lab-wp-releases/releases/download/v1.4.5/refine-lab-wp-1.4.5.zip",
-  "sha256": "c3fb0eee9e62ed649686d109688c0ad496740a5538b3d3e58e5ff0281d650b3c",
+  "version": "1.4.6",
+  "package": "https://github.com/hoquangthaiholy/refine-lab-wp-releases/releases/download/v1.4.6/refine-lab-wp-1.4.6.zip",
+  "sha256": "27665a35f3ca9801ba6e4df44ba8da5fec39e016ea2b8a3101fa44fc00303bdd",
   "requires": "7.0",
   "released": "2026-12-23",
   "homepage": "https://refine-lab.com/",
   "sections": {
-    "changelog": "<h4>1.4.5</h4><ul><li>Support multiple comma-separated recipients in Send to and per-form Recipient email</li><li>Add dynamic \"Also send to field\" routing (reads saved block repeater options safely server-side) and refinelab_forms_notification_recipient filter</li><li>Add per-entry Email Delivery Log (queued/sent/failed status with wp_mail_failed error) and Entries list column</li><li>Redesign Forms admin as a Posts/Pages-style per-form, per-language list with language filter and compact detail view</li><li>Restore per-form, per-language 30-day entries bar chart and remove the Handle form submissions toggle (always on)</li><li>Support per-form, per-language success and error messages on both AJAX responses and frontend fallback config</li></ul>"
+    "changelog": "<h4>1.4.6</h4><ul><li>Fix the Refine Lab admin bar shortcut to link to the Overview page (refinelab-overview) instead of a nonexistent slug</li></ul>"
   }
 }
